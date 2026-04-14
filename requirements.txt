@@ -1,0 +1,42 @@
+# =============================================================================
+# GovShield — AI Fraud Detection Platform
+# requirements.txt — Pod.ai Submission | April 2026
+# =============================================================================
+# Tested with Python 3.13.7 (64-bit, Windows)
+# All packages install as pre-built wheels — no C compiler required.
+# MLP backend: PyTorch CPU (TensorFlow does not yet support Python 3.13)
+#
+# Install:
+#   pip install -r requirements.txt
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# =============================================================================
+
+# ── Core Web Framework ────────────────────────────────────────────────────────
+streamlit==1.56.0
+
+# ── Data Science Stack ────────────────────────────────────────────────────────
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+
+# ── Class Imbalance (SMOTE) ───────────────────────────────────────────────────
+# SMOTE: Synthetic Minority Over-sampling Technique for 1% fraud ratio
+imbalanced-learn==0.14.1
+
+# ── Gradient Boosting ─────────────────────────────────────────────────────────
+xgboost==3.2.0
+
+# ── Deep Learning — PyTorch CPU (Python 3.13 compatible) ─────────────────────
+# Install separately: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu
+# Note: tensorflow does not yet support Python 3.13; PyTorch is used instead.
+
+# ── Explainability (SHAP TreeExplainer) ──────────────────────────────────────
+shap==0.51.0
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+plotly==6.7.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+Pillow==12.2.0
+scipy==1.17.1
